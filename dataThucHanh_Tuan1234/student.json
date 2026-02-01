@@ -1,0 +1,222 @@
+[
+  {
+    "_id": "sv1001",
+    "hoTen": "Nguyễn Văn A",
+    "tuoi": 20,
+    "lop": "CNTT1",
+    "kyNang": ["Lập trình Java", "SQL"],
+    "diem": [
+      {
+        "monHoc": "Lập trình Java",
+        "diemSo": 8.5,
+        "xepHang": "Giỏi"
+      },
+      {
+        "monHoc": "SQL",
+        "diemSo": 7.0,
+        "xepHang": "Khá"
+      }
+    ],
+    "namKinhNghiem": [3, 1],
+    "queQuan": "Hà Nội",
+    "email": "nguyenvana@gmail.com"
+  },
+  {
+    "_id": "sv1002",
+    "hoTen": "Trần Thị B",
+    "tuoi": 21,
+    "lop": "CNTT1",
+    "kyNang": ["Python", "Machine Learning"],
+    "diem": [
+      {
+        "monHoc": "Python",
+        "diemSo": 9.0,
+        "xepHang": "Giỏi"
+      },
+      {
+        "monHoc": "Machine Learning",
+        "diemSo": 8.5,
+        "xepHang": "Giỏi"
+      }
+    ],
+    "namKinhNghiem": [2, 2],
+    "queQuan": "Hồ Chí Minh",
+    "email": "tranthib@gmail.com"
+  },
+  {
+    "_id": "sv1003",
+    "hoTen": "Lê Văn C",
+    "tuoi": 22,
+    "lop": "Đồ Họa",
+    "kyNang": ["Photoshop", "Illustrator"],
+    "diem": [
+      {
+        "monHoc": "Thiết kế Đồ họa",
+        "diemSo": 8.0,
+        "xepHang": "Giỏi"
+      },
+      {
+        "monHoc": "Dựng hình 3D",
+        "diemSo": 6.5,
+        "xepHang": "Khá"
+      }
+    ],
+    "namKinhNghiem": [4, 1],
+    "queQuan": "Đà Nẵng",
+    "email": "levanc@gmail.com"
+  },
+  {
+    "_id": "sv1004",
+    "hoTen": "Phạm Thị D",
+    "tuoi": 20,
+    "lop": "CNTT2",
+    "kyNang": ["C#", ".NET", "SQL"],
+    "diem": [
+      {
+        "monHoc": "Lập trình C#",
+        "diemSo": 7.5,
+        "xepHang": "Khá"
+      },
+      {
+        "monHoc": ".NET",
+        "diemSo": 8.0,
+        "xepHang": "Giỏi"
+      }
+    ],
+    "namKinhNghiem": [2, 3],
+    "queQuan": "Hà Nội",
+    "email": "phamthid@gmail.com"
+  },
+  {
+    "_id": "sv1005",
+    "hoTen": "Hoàng Văn E",
+    "tuoi": 21,
+    "lop": "CNTT1",
+    "kyNang": ["Java", "Spring Framework"],
+    "diem": [
+      {
+        "monHoc": "Lập trình Java",
+        "diemSo": 9.5,
+        "xepHang": "Giỏi"
+      },
+      {
+        "monHoc": "Spring",
+        "diemSo": 9.0,
+        "xepHang": "Giỏi"
+      }
+    ],
+    "namKinhNghiem": [3, 2],
+    "queQuan": "Hải Phòng",
+    "email": "hoangvane@gmail.com"
+  },
+  {
+    "_id": "sv1006",
+    "hoTen": "Ngô Thị F",
+    "tuoi": 20,
+    "lop": "Điện tử",
+    "kyNang": ["C++", "Arduino"],
+    "diem": [
+      {
+        "monHoc": "Lập trình C++",
+        "diemSo": 6.0,
+        "xepHang": "Trung bình"
+      },
+      {
+        "monHoc": "Mạch điện",
+        "diemSo": 7.5,
+        "xepHang": "Khá"
+      }
+    ],
+    "namKinhNghiem": [1, 1],
+    "queQuan": "Thái Bình",
+    "email": "ngothif@gmail.com"
+  },
+  {
+    "_id": "sv1007",
+    "hoTen": "Vũ Văn G",
+    "tuoi": 23,
+    "lop": "CNTT2",
+    "kyNang": ["PHP", "Laravel"],
+    "diem": [
+      {
+        "monHoc": "Lập trình Web",
+        "diemSo": 8.0,
+        "xepHang": "Giỏi"
+      },
+      {
+        "monHoc": "Laravel",
+        "diemSo": 7.0,
+        "xepHang": "Khá"
+      }
+    ],
+    "namKinhNghiem": [5, 2],
+    "queQuan": "Hồ Chí Minh",
+    "email": "vuvang@gmail.com"
+  },
+  {
+    "_id": "sv1008",
+    "hoTen": "Đinh Thị H",
+    "tuoi": 21,
+    "lop": "Kinh Tế",
+    "kyNang": ["Kế toán", "Excel"],
+    "diem": [
+      {
+        "monHoc": "Kế toán Tài chính",
+        "diemSo": 9.0,
+        "xepHang": "Giỏi"
+      },
+      {
+        "monHoc": "Kinh tế vi mô",
+        "diemSo": 8.5,
+        "xepHang": "Giỏi"
+      }
+    ],
+    "namKinhNghiem": [3, 0],
+    "queQuan": "Nghệ An",
+    "email": "dinhthih@gmail.com"
+  },
+  {
+    "_id": "sv1009",
+    "hoTen": "Nguyễn Văn I",
+    "tuoi": 20,
+    "lop": "CNTT1",
+    "kyNang": ["JavaScript", "ReactJS"],
+    "diem": [
+      {
+        "monHoc": "Lập trình JS",
+        "diemSo": 8.5,
+        "xepHang": "Giỏi"
+      },
+      {
+        "monHoc": "ReactJS",
+        "diemSo": 9.5,
+        "xepHang": "Giỏi"
+      }
+    ],
+    "namKinhNghiem": [2, 1],
+    "queQuan": "Hà Nội",
+    "email": "nguyenvani@gmail.com"
+  },
+  {
+    "_id": "sv1010",
+    "hoTen": "Lê Thị K",
+    "tuoi": 22,
+    "lop": "Điện tử",
+    "kyNang": ["Java", "C++", "VBA"],
+    "diem": [
+      {
+        "monHoc": "Lập trình hướng đối tượng",
+        "diemSo": 7.0,
+        "xepHang": "Khá"
+      },
+      {
+        "monHoc": "Lập trình nhúng",
+        "diemSo": 6.8,
+        "xepHang": "Khá"
+      }
+    ],
+    "namKinhNghiem": [3, 3],
+    "queQuan": "Hà Giang",
+    "email": "lethik@gmail.com"
+  }
+]

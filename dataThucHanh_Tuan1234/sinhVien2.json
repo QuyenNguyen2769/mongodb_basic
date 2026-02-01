@@ -1,0 +1,180 @@
+[{
+        "id": "sv1001",
+        "hoTen": "Nguyễn Văn A",
+        "tuoi": 20,
+        "lop": "CNTT1",
+        "kyNang": ["Lập trình Java", "SQL"],
+        "diem": [{ "monHoc": "Lập trình Java", "diemSo": 8.5, "xepHang": "Giỏi" }, { "monHoc": "SQL", "diemSo": 7.0, "xepHang": "Khá" }],
+        "namKinhNghiem": [3, 1],
+        "queQuan": "Hà Nội",
+        "email": "nguyenvana@gmail.com"
+    },
+    {
+        "id": "sv1002",
+        "hoTen": "Trần Thị B",
+        "tuoi": 21,
+        "lop": "KTMT2",
+        "kyNang": ["Python", "Machine Learning"],
+        "diem": [
+            { "monHoc": "Python", "diemSo": 9.0, "xepHang": "Xuất sắc" },
+            { "monHoc": "Machine Learning", "diemSo": 8.0, "xepHang": "Giỏi" }
+        ],
+        "namKinhNghiem": [2, 2],
+        "queQuan": "Đà Nẵng",
+        "email": "tranthib@gmail.com"
+    },
+    {
+        "id": "sv1003",
+        "hoTen": "Lê Văn C",
+        "tuoi": 22,
+        "lop": "ATTT3",
+        "kyNang": ["An toàn mạng", "Linux"],
+        "diem": [
+            { "monHoc": "An toàn mạng", "diemSo": 8.5, "xepHang": "Giỏi" },
+            { "monHoc": "Linux", "diemSo": 7.5, "xepHang": "Khá" }
+        ],
+        "namKinhNghiem": [1, 3],
+        "queQuan": "TP.HCM",
+        "email": "levanc@gmail.com"
+    },
+    {
+        "id": "sv1004",
+        "hoTen": "Phạm Thị D",
+        "tuoi": 19,
+        "lop": "CNTT1",
+        "kyNang": ["Frontend Development", "UI/UX"],
+        "diem": [
+            { "monHoc": "Frontend Development", "diemSo": 8.0, "xepHang": "Giỏi" },
+            { "monHoc": "UI/UX", "diemSo": 9.0, "xepHang": "Xuất sắc" }
+        ],
+        "namKinhNghiem": [2, 1],
+        "queQuan": "Cần Thơ",
+        "email": "phamthid@gmail.com"
+    },
+    {
+        "id": "sv1001",
+        "hoTen": "Nguyễn Văn A",
+        "tuoi": 20,
+        "lop": "CNTT1",
+        "kyNang": ["Lập trình Java", "SQL"],
+        "diem": [
+            { "monHoc": "Lập trình Java", "diemSo": 8.5, "xepHang": "Giỏi" },
+            { "monHoc": "SQL", "diemSo": 7.0, "xepHang": "Khá" }
+        ],
+        "namKinhNghiem": [3, 1],
+        "queQuan": "Hà Nội",
+        "email": "nguyenvana@gmail.com"
+    },
+    {
+        "id": "sv1002",
+        "hoTen": "Trần Thị B",
+        "tuoi": 21,
+        "lop": "KTMT2",
+        "kyNang": ["Python", "Machine Learning"],
+        "diem": [
+            { "monHoc": "Python", "diemSo": 9.0, "xepHang": "Xuất sắc" },
+            { "monHoc": "Machine Learning", "diemSo": 8.0, "xepHang": "Giỏi" }
+        ],
+        "namKinhNghiem": [2, 2],
+        "queQuan": "Đà Nẵng",
+        "email": "tranthib@gmail.com"
+    },
+    {
+        "id": "sv1003",
+        "hoTen": "Lê Văn C",
+        "tuoi": 22,
+        "lop": "ATTT3",
+        "kyNang": ["An toàn mạng", "Linux"],
+        "diem": [
+            { "monHoc": "An toàn mạng", "diemSo": 8.5, "xepHang": "Giỏi" },
+            { "monHoc": "Linux", "diemSo": 7.5, "xepHang": "Khá" }
+        ],
+        "namKinhNghiem": [1, 3],
+        "queQuan": "TP.HCM",
+        "email": "levanc@gmail.com"
+    },
+    {
+        "id": "sv1004",
+        "hoTen": "Phạm Thị D",
+        "tuoi": 19,
+        "lop": "CNTT1",
+        "kyNang": ["Frontend Development", "UI/UX"],
+        "diem": [
+            { "monHoc": "Frontend Development", "diemSo": 8.0, "xepHang": "Giỏi" },
+            { "monHoc": "UI/UX", "diemSo": 9.0, "xepHang": "Xuất sắc" }
+        ],
+        "namKinhNghiem": [2, 1],
+        "queQuan": "Cần Thơ",
+        "email": "phamthid@gmail.com"
+    },
+    {
+        "id": "sv1005",
+        "hoTen": "Hoàng Văn E",
+        "tuoi": 23,
+        "lop": "KHMT4",
+        "kyNang": ["C++", "Thuật toán"],
+        "diem": [
+            { "monHoc": "C++", "diemSo": 8.5, "xepHang": "Giỏi" },
+            { "monHoc": "Thuật toán", "diemSo": 9.5, "xepHang": "Xuất sắc" }
+        ],
+        "namKinhNghiem": [4, 3],
+        "queQuan": "Hải Phòng",
+        "email": "hoangvane@gmail.com"
+    },
+    {
+        "id": "sv1006",
+        "hoTen": "Vũ Thị F",
+        "tuoi": 20,
+        "lop": "MMT5",
+        "kyNang": ["Photoshop", "Illustrator"],
+        "diem": [
+            { "monHoc": "Photoshop", "diemSo": 8.0, "xepHang": "Giỏi" },
+            { "monHoc": "Illustrator", "diemSo": 8.5, "xepHang": "Giỏi" }
+        ],
+        "namKinhNghiem": [2, 2],
+        "queQuan": "Nghệ An",
+        "email": "vuthif@gmail.com"
+    },
+    {
+        "id": "sv1007",
+        "hoTen": "Đặng Văn G",
+        "tuoi": 21,
+        "lop": "HTTT6",
+        "kyNang": ["Database", "Network"],
+        "diem": [
+            { "monHoc": "Database", "diemSo": 7.5, "xepHang": "Khá" },
+            { "monHoc": "Network", "diemSo": 8.0, "xepHang": "Giỏi" }
+        ],
+        "namKinhNghiem": [2, 1],
+        "queQuan": "Quảng Ninh",
+        "email": "dangvang@gmail.com"
+    },
+    {
+        "id": "sv1008",
+        "hoTen": "Bùi Thị H",
+        "tuoi": 22,
+        "lop": "CNTT2",
+        "kyNang": ["ReactJS", "NodeJS"],
+        "diem": [
+            { "monHoc": "ReactJS", "diemSo": 9.0, "xepHang": "Xuất sắc" },
+            { "monHoc": "NodeJS", "diemSo": 8.5, "xepHang": "Giỏi" }
+        ],
+        "namKinhNghiem": [3, 2],
+        "queQuan": "Bình Dương",
+        "email": "buithih@gmail.com"
+    },
+    {
+        "id": "sv1009",
+        "hoTen": "Ngô Văn I",
+        "tuoi": 19,
+        "lop": "ATTT2",
+        "kyNang": ["Ethical Hacking", "Cryptography"],
+        "diem": [
+            { "monHoc": "Ethical Hacking", "diemSo": 9.5, "xepHang": "Xuất sắc" },
+            { "monHoc": "Cryptography", "diemSo": 8.0, "xepHang": "Giỏi" }
+        ],
+        "namKinhNghiem": [1, 2],
+        "queQuan": "Đồng Nai",
+        "email": "ngovani@gmail.com"
+    }
+]

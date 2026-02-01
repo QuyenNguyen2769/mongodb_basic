@@ -1,0 +1,12 @@
+{
+_id: ObjectId("6131a2a278b3264add832588"),
+diemTB: 9.5,
+ dsDienthoai: [ '0947536844' ],
+ email: 'Chuot@gmail.com',
+ gioitinh: 'Nam',
+ ho: 'Nguyễn Việt',
+ malop: 'DHKTPM15B',
+ mssv: '19296011',
+ ngaysinh: ISODate("2001-09-15T00:00:00.000Z"),
+ ten: 'Anh'
+}
